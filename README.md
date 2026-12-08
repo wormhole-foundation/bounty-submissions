@@ -1,6 +1,6 @@
 # Wormhole bug bounty submissions
 
-This repository receives reports from the Wormhole bug bounty program. It has no code and accepts no issues or pull requests.
+This repository receives reports from the Wormhole bug bounty program. It has no code and accepts no pull requests. Issues in this repo may be used to publicly document previous findings - it is advisable to cross reference your submission with the open issues in this and all other relevant repositories before submitting.
 
 **To report a vulnerability, use the bug bounty portal: https://bounty.wormhole.com.**
 
